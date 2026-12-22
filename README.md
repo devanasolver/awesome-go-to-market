@@ -40,6 +40,7 @@ Part of a series of use-case directories. Last full check: 2026-10-18.
 Sites built around launch day: post your product, get votes and feedback. Best used one or two at a time, with a real launch post, not all at once.
 
 - [BetaList](https://betalist.com) - Features pre-launch and recently launched startups. All submissions are paid now, with an automatic full refund if your startup is not selected. Your product needs its own domain. **Cost:** Paid (full refund if not selected). [Submit here](https://betalist.com/submit).
+- [CodeTrendy](https://codetrendy.com) - Directory of new startups, dev tools and online products. The free listing needs an account, a badge on your homepage and a wait of at least 30 days; paid listings go live right away without the badge. **Cost:** Free with badge, or paid from $21. [Submit here](https://codetrendy.com/submit).
 - [Fazier](https://fazier.com) - Daily product launch platform. Free launch tier, plus paid options ($29-$69) with extra visibility. **Cost:** Free + paid from $29. [Submit here](https://fazier.com/submit).
 - [Hacker News (Show HN)](https://news.ycombinator.com) - Post a Show HN when your product is ready to try. Huge technical audience with strict rules: read the Show HN guidelines (news.ycombinator.com/showhn.html) before posting. **Cost:** Free. [Submit here](https://news.ycombinator.com/submit).
 - [LaunchIgniter](https://launchigniter.com) - Launch scheduling platform. Sign in with Google or GitHub and schedule your launch day. **Cost:** Free. [Submit here](https://launchigniter.com/submit).
