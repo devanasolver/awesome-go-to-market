@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Stepthrough (directories). Suggested by the owner.
+
 ## 2026-10-18
 
 - First version: 42 verified places to launch and list an AI app, in 7 categories.
