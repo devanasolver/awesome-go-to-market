@@ -53,6 +53,7 @@ Sites built around launch day: post your product, get votes and feedback. Best u
 
 Catalogs of AI tools that send long-tail traffic and a backlink. Many charge a review or listing fee; the cost column says which.
 
+- [Agent Index](https://aiagentindex.com) - Directory of AI agents, agent tools, MCP servers and public APIs, grouped by category. Places are paid. No account needed; a person reads every request. **Cost:** Paid. [Submit here](https://aiagentindex.com/get-listed/).
 - [Dang.ai](https://dang.ai) - AI tools directory. The free listing needs a crawlable backlink and takes up to 4 weeks; $49 skips the backlink and adds a Featured badge; Pro is $30 setup plus $19/mo. **Cost:** Free with backlink, or $49. [Submit here](https://dang.ai/submit).
 - [Easy With AI](https://easywithai.com) - AI tools directory with permanent dofollow listings. $125 one-time fee; free for free or open-source education and research tools, 50% off for paid ones in those categories. **Cost:** $125 one-time (free for education/research tools). [Submit here](https://easywithai.com/submit-tool/).
 - [Future Tools](https://www.futuretools.io) - Matt Wolfe's curated AI tools directory. Free submission, manually reviewed before listing. **Cost:** Free. [Submit here](https://www.futuretools.io/submit-a-tool).
